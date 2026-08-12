@@ -5,7 +5,7 @@ Photons over Parameters: Training-Free Sparse-View CT Reconstruction
 Training-free sparse-view CT reconstruction.
 
 ## Paper
-Submitted to IEEE DSAA 2026 - CIVIL Special Session (under review).
+Submitted to ICVGIP 2026 ISI, Kolkata - (under review).
 
 ## Requirements
 - MATLAB R2025a or later
